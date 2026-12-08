@@ -2,7 +2,9 @@
   "name": "wdd330",
   "private": true,
   "scripts": {
-    "start": "npm --prefix wdd30-final-project start",
-    "test": "npm --prefix wdd30-final-project test"
+    "start": "npm --prefix wdd30-final-project run start",
+    "test": "npm --prefix wdd30-final-project run test",
+    "lint": "npm --prefix wdd30-final-project run lint",
+    "build": "npm --prefix wdd30-final-project run build"
   }
 }
