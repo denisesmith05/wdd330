@@ -1,0 +1,7 @@
+{
+  "name": "wdd330",
+  "private": true,
+  "scripts": {
+    "start": "python3 -m http.server 4173 --directory wdd30-final-project"
+  }
+}
